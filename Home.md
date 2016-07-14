@@ -3,6 +3,7 @@
 This is a Maven Project created with [Spring Initializr](https://start.spring.io/) tool. Then it was converted to Eclipse project using the Eclipse Maven Import in order to convert this project in a valid Eclipse project.
 
 1. Maven
+2. JDK 1.7 or higher
 2. Spring Framework 3
 3. Spring Tool Suit (recommended)
 
