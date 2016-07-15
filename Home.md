@@ -56,6 +56,8 @@ The POST method Indicates that we want to insert a new record (new Country in th
 
 1. **POST:**[host]/_**api/v1/country**_
 
+**Required param: country (jSON).**
+
 Example of valid request headers:
 
     POST /api/v1/country HTTP/1.1
