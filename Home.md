@@ -64,8 +64,8 @@ Example of valid request headers:
     authorization: Basic YWRtaW46MDg5MWRh
     content-length: 48
     {	
-        "name":"NuevoPais", 
-        "abbr":"NP"
+        "name":"Eritrea", 
+        "abbr":"ER"
     }
 
 ##PUT METHOD:
@@ -81,6 +81,6 @@ Example of valid request headers:
     authorization: Basic YWRtaW46MDg5MWRh
     content-length: 51
     {	
-        "name":"Eritrea", 
-        "abbr":"ER"
+        "name":"Spain", 
+        "abbr":"ES"
     }
