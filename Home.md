@@ -58,7 +58,7 @@ Example of valid request headers:
     content-type: application/json
     authorization: Basic YWRtaW46MDg5MWRh
     content-length: 51
-   {	
-       "name":"Eritrea", 
-       "abbr":"ER"
-   }
+    {	
+        "name":"Eritrea", 
+        "abbr":"ER"
+    }
