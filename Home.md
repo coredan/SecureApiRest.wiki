@@ -5,7 +5,7 @@ This is a Maven Project created with [Spring Initializr](https://start.spring.io
 1. Maven
 2. JDK 1.7 or higher
 2. Spring Framework 3
-3. Spring Tool Suit (recommended)
+3. Install (move) the SQLite database to a specific location with read and write. This location must be defined in the project application.properties. By default: "C:/api/apidb.sqlite3".
 
 #How to use this API
 ##GET METHOD:
@@ -30,3 +30,19 @@ There are three resources to consume in this simple API:
     `ApiRest/country/1` _(returns the country whose id is 1)_
 
 ##POST METHOD:
+The POST method Indicates that we want to insert a new record (new Country in the countries list). 
+The POST HTTP method 
+
+1. [host]/_**api/v1/countries**_
+
+Example of valid request headers:
+
+    POST /api/v1/country HTTP/1.1
+    HOST: localhost:8080
+    content-type: application/json
+    authorization: Basic YWRtaW46MDg5MWRh
+    content-length: 48
+    {	
+        "name":"NuevoPais", 
+        "abbr":"NP"
+    }
