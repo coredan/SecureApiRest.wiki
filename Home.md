@@ -13,7 +13,7 @@ This is a Maven Project created with [Spring Initializr](https://start.spring.io
 ##GET METHOD:
 The HTTP GET method returns can returns a paged list of countries or a single one (depending on how it's called). None of the GET request requires authentication.
 
-1. **GET:**[host]/_**api/v1/country**_
+:one: **GET:**[host]/_**api/v1/country**_
 
 Gives the first page of the countries list (first 20 results). Same that `/api/v1/country?page=0`
 
@@ -25,7 +25,7 @@ Example of valid request headers:
     HOST: localhost:8080
     content-type: application/json 
 
-2. **GET:**[host]/_**api/v1/country?page={N}**_
+:two: **GET:**[host]/_**api/v1/country?page={N}**_
 
     You can get a paginated list of countries and specify the page number with the **"page"** parameter.
 
@@ -39,7 +39,7 @@ Example of valid request headers:
     HOST: localhost:8080
     content-type: application/json
  
-3. **GET:**[host]/_**api/v1/country/{id}**_
+:three: **GET:**[host]/_**api/v1/country/{id}**_
 
     Returns a unique country as result. The country will be selected based on the provided ID (must exist). For example:
 
@@ -54,7 +54,7 @@ Example of valid request headers:
 ##POST METHOD:
 The POST method Indicates that we want to insert a new record (new Country in the countries list). **Needs Basic Athentication**.
 
-1. **POST:**[host]/_**api/v1/country**_
+:one: **POST:**[host]/_**api/v1/country**_
 
 :triangular_flag_on_post: **Requires header params:**
 
@@ -76,7 +76,7 @@ Example of valid request headers:
 ##PUT METHOD:
 The PUT method Indicates that we want to **update** a new record with another one. **Needs Basic Athentication**
 
-1. **PUT:**[host]/_**api/v1/country/{id}**_
+:one: **PUT:**[host]/_**api/v1/country/{id}**_
 
 :triangular_flag_on_post: **Requires header params:**
 
