@@ -7,7 +7,7 @@ This is a Maven Project created with [Spring Initializr](https://start.spring.io
 2. Spring Framework 3
 3. Install (move) the SQLite database to a specific location with read and write. This location must be defined in the project application.properties. By default: "C:/api/apidb.sqlite3".
 
-**You can download the current SQLite Db from <a href="https://drive.google.com/file/d/0B8YizmSgDWrhbWpUX3ZyWXNScTQ/view?usp=sharing" target="_blank">here</a>**
+**You can download the current SQLite Db from [here](https://drive.google.com/file/d/0B8YizmSgDWrhbWpUX3ZyWXNScTQ/view?usp=sharing){:target="_blank"}**
 
 #How to use this API
 ##GET METHOD:
