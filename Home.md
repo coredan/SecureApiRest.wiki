@@ -102,3 +102,28 @@ The Country object is very simple POJO with 3 properties: and **id (auto-generat
     {"name":"Spain", "abbr":"ES"}
 
 _In the above example we have the jSON structure of the Spain Country object._
+
+##Basic Authentication
+
+The POST and PUT HTTP methods require an authorization param with a Basic Authentication value. This value can be easily obtained encoding (base64) our credentials in _username:password_ format.
+
+#Advanced Rest Client
+
+I usually use the ARC to test my services. ARC is a powerful highly configurable tool for Rest services testing. And it's free.
+
+Features:
+- Integrated with Google Drive
+- Requests made on sockets which gives you more control over HTTP headers
+- Convenient HTTP headers and payload editor
+- WebSockets!
+- help with filling HTTP headers (hint + code completion)
+- add headers list as raw data or via form
+- construct POST or PUT body via raw input, form or send file(s) with request
+- set custom form encoding
+- remember latest request (save current form state and restore on load)
+- save (Ctrl+S) and open (Ctrl+O) saved request forms
+- history of requests
+- data import/export
+
+To use it you must install [this extension](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo) for Google Chrome.
+
