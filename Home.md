@@ -17,7 +17,7 @@ The HTTP GET method returns can returns a paged list of countries or a single on
 
 Gives the first page of the countries list (first 20 results). Same that `/api/v1/country?page=0`
 
-    `api/v1/country` _(will return the country list page 0)
+    **`api/v1/country`** _(returns the country list page 0)
     
 Example of valid request headers:
 
@@ -31,7 +31,7 @@ Example of valid request headers:
 
 For example:
 
-    `api/v1/country?page=1`
+    **`api/v1/country?page=1** (returns the page 1 with its 20 results)`
 
 Example of valid request headers:
 
@@ -43,7 +43,7 @@ Example of valid request headers:
 
     Returns a unique country as result. The country will be selected based on the provided ID (must exist). For example:
 
-    `ApiRest/country/1` _(returns the country whose id is 1)_
+    **`ApiRest/country/1** _(returns the country whose id is 1)_`
 
 Example of valid request headers:
 
