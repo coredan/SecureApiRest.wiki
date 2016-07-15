@@ -56,7 +56,7 @@ The POST method Indicates that we want to insert a new record (new Country in th
 
 1. **POST:**[host]/_**api/v1/country**_
 
-**Required param: country (jSON).**
+:warning: **Required param: Country (jSON).**
 
 Example of valid request headers:
 
@@ -74,6 +74,8 @@ Example of valid request headers:
 The PUT method Indicates that we want to **update** a new record with another one. **Needs Basic Athentication**
 
 1. **PUT:**[host]/_**api/v1/country/{id}**_
+
+:warning: **Required param: Country (jSON).**
 
 Example of valid request headers:
 
