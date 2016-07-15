@@ -9,13 +9,13 @@ This is a Maven Project created with [Spring Initializr](https://start.spring.io
 
 #How to use this API
 ##GET METHOD:
-There are three resources to consume in this simple API:
+There are 3 resources to consume in this simple API:
 
-1. [host]/_**api/v1/countries**_
+1. **GET:**[host]/_**api/v1/countries**_
 
    `api/v1/countries` _(will return the country list page 0)
 
-2. [host]/_**ApiRest/countries/{page}[&size=s]**_
+2. **GET:**[host]/_**ApiRest/countries/{page}[&size=s]**_
 
     You can get a paginated list of countries and specify the size of the page (the number of results which will be returned in each call). For example:
 
@@ -23,7 +23,7 @@ There are three resources to consume in this simple API:
 
     `api/v1/countries/1&size=20`_(the size attribute is optional)_
 
-3. [host]/_**api/v1/country/{id}**_
+3. **GET:**[host]/_**api/v1/country/{id}**_
 
     Returns a unique country as result. The country will be selected based on the provided ID (must exist). For example:
 
@@ -31,9 +31,8 @@ There are three resources to consume in this simple API:
 
 ##POST METHOD:
 The POST method Indicates that we want to insert a new record (new Country in the countries list). 
-The POST HTTP method 
 
-1. [host]/_**api/v1/countries**_
+1. **POST:**[host]/_**api/v1/countries**_
 
 Example of valid request headers:
 
@@ -46,3 +45,20 @@ Example of valid request headers:
         "name":"NuevoPais", 
         "abbr":"NP"
     }
+
+##PUT METHOD:
+The PUT method Indicates that we want to **update** a new record with another one. 
+
+1. **PUT:**[host]/_**api/v1/countries/{id}**_
+
+Example of valid request headers:
+
+    PUT /api/v1/country/200 HTTP/1.1
+    HOST: localhost:8080
+    content-type: application/json
+    authorization: Basic YWRtaW46MDg5MWRh
+    content-length: 51
+   {	
+       "name":"Eritrea", 
+       "abbr":"ER"
+   }
