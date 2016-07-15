@@ -15,7 +15,13 @@ There are 3 resources to consume in this simple API:
 
 1. **GET:**[host]/_**api/v1/countries**_
 
-   `api/v1/countries` _(will return the country list page 0)
+    `api/v1/countries` _(will return the country list page 0)
+    
+    GET /api/v1/country HTTP/1.1
+    HOST: localhost:8080
+    content-type: application/json
+    authorization: Basic YWRtaW46MDg5MWRh
+ 
 
 2. **GET:**[host]/_**ApiRest/countries/{page}[&size=s]**_
 
