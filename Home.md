@@ -25,7 +25,7 @@ Example of valid request headers:
     HOST: localhost:8080
     content-type: application/json 
 
-2. **GET:**[host]/_**ApiRest/country?page={N}**_
+2. **GET:**[host]/_**api/v1/country?page={N}**_
 
     You can get a paginated list of countries and specify the size of the page (the number of results which will be returned in each call).
 
