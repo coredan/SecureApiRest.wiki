@@ -15,7 +15,7 @@ The HTTP GET method returns can returns a paged list of countries or a single on
 
 1. **GET:**[host]/_**api/v1/country**_
 
-Gives the first page of the countries list (first 20 results).
+Gives the first page of the countries list (first 20 results). Same that `/api/v1/country?page=0`
 
     `api/v1/country` _(will return the country list page 0)
     
