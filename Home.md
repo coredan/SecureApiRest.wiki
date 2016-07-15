@@ -95,8 +95,10 @@ Example of valid request headers:
         "abbr":"ES"
     }
 
-##Country Object - jSon Structure:
+##Country Object - jSON representation:
 
-The Country object is very simple POJO with 3 properties: and id (auto-generated), a country name and a country abbreviation (country code). In jSON representation, it looks like:
+The Country object is very simple POJO with 3 properties: and **id (auto-generated)**, a country name and a country abbreviation (country code). In jSON representation, it looks like:
 
     {"name":"Spain", "abbr":"ES"}
+
+In this case, we are the jSON structure of the Spain Country object.
