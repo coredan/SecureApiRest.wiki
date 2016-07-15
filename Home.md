@@ -11,7 +11,7 @@ This is a Maven Project created with [Spring Initializr](https://start.spring.io
 
 #How to use this API
 ##GET METHOD:
-The HTTP GET method returns can returns a paged list of countries or a single one (depending on how it's called). None of the GET request requires authentication.
+The HTTP GET method returns a paged list of countries or a single one (depending on how it's called). None of the GET request requires authentication.
 
 :one: **GET:**[host]/_**api/v1/country**_
 
