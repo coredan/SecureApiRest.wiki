@@ -54,7 +54,7 @@ Example of valid request headers:
 ##POST METHOD:
 The POST method Indicates that we want to insert a new record (new Country in the countries list). **Needs Basic Athentication**.
 
-1. **POST:**[host]/_**api/v1/countries**_
+1. **POST:**[host]/_**api/v1/country**_
 
 Example of valid request headers:
 
@@ -71,7 +71,7 @@ Example of valid request headers:
 ##PUT METHOD:
 The PUT method Indicates that we want to **update** a new record with another one. **Needs Basic Athentication**
 
-1. **PUT:**[host]/_**api/v1/countries/{id}**_
+1. **PUT:**[host]/_**api/v1/country/{id}**_
 
 Example of valid request headers:
 
