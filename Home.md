@@ -13,7 +13,7 @@ This is a Maven Project created with [Spring Initializr](https://start.spring.io
 ##GET METHOD:
 There are 3 resources to consume in this simple API:
 
-1. **GET:**[host]/_**api/v1/countries**_
+1. **GET:**[host]/_**api/v1/country**_
 
 Gives the first page of the countries list (first 20 results).
 
