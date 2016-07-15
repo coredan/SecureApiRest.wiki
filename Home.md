@@ -56,9 +56,9 @@ The POST method Indicates that we want to insert a new record (new Country in th
 
 1. **POST:**[host]/_**api/v1/country**_
 
-:triangular_flag_on_post: **Required param: BasicAuthentication (username/password).**
+:triangular_flag_on_post: **Requires header param: BasicAuthentication (username/password).**
 
-:triangular_flag_on_post: **Required param: Country (jSON).**
+:triangular_flag_on_post: **Requires header param: Country (jSON).**
 
 Example of valid request headers:
 
@@ -77,9 +77,9 @@ The PUT method Indicates that we want to **update** a new record with another on
 
 1. **PUT:**[host]/_**api/v1/country/{id}**_
 
-:triangular_flag_on_post: **Required param: BasicAuthentication (username/password).**
+:triangular_flag_on_post: **Requires header param: BasicAuthentication (username/password).**
 
-:triangular_flag_on_post: **Required param: Country (jSON).**
+:triangular_flag_on_post: **Requires header param: Country (jSON).**
 
 Example of valid request headers:
 
