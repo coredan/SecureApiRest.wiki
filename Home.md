@@ -101,4 +101,4 @@ The Country object is very simple POJO with 3 properties: and **id (auto-generat
 
     {"name":"Spain", "abbr":"ES"}
 
-In this case, we are the jSON structure of the Spain Country object.
+_In the above example we have the jSON structure of the Spain Country object._
