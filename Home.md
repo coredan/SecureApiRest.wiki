@@ -23,13 +23,13 @@ Example of valid request headers:
 
     GET /api/v1/country HTTP/1.1
     HOST: localhost:8080
-    content-type: application/json
-    authorization: Basic YWRtaW46MDg5MWRh
- 
+    content-type: application/json 
 
 2. **GET:**[host]/_**ApiRest/countries/{page}[&size=s]**_
 
-    You can get a paginated list of countries and specify the size of the page (the number of results which will be returned in each call). For example:
+    You can get a paginated list of countries and specify the size of the page (the number of results which will be returned in each call). None of the GET request needs authentication.
+
+For example:
 
     `api/v1/country?page=1`
 
@@ -38,7 +38,6 @@ Example of valid request headers:
     GET /api/v1/country?page=1 HTTP/1.1
     HOST: localhost:8080
     content-type: application/json
-    authorization: Basic YWRtaW46MDg5MWRh
  
 3. **GET:**[host]/_**api/v1/country/{id}**_
 
@@ -51,10 +50,9 @@ Example of valid request headers:
     GET /api/v1/country/1 HTTP/1.1
     HOST: localhost:8080
     content-type: application/json
-    authorization: Basic YWRtaW46MDg5MWRh
 
 ##POST METHOD:
-The POST method Indicates that we want to insert a new record (new Country in the countries list). 
+The POST method Indicates that we want to insert a new record (new Country in the countries list). **Needs Basic Athentication**.
 
 1. **POST:**[host]/_**api/v1/countries**_
 
@@ -71,7 +69,7 @@ Example of valid request headers:
     }
 
 ##PUT METHOD:
-The PUT method Indicates that we want to **update** a new record with another one. 
+The PUT method Indicates that we want to **update** a new record with another one. **Needs Basic Athentication**
 
 1. **PUT:**[host]/_**api/v1/countries/{id}**_
 
