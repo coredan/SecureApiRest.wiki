@@ -11,7 +11,7 @@ This is a Maven Project created with [Spring Initializr](https://start.spring.io
 
 #How to use this API
 ##GET METHOD:
-There are 3 resources to consume in this simple API:
+The HTTP GET method returns can returns a paged list of countries or a single one (depending on how it's called). None of the GET request requires authentication.
 
 1. **GET:**[host]/_**api/v1/country**_
 
@@ -25,9 +25,9 @@ Example of valid request headers:
     HOST: localhost:8080
     content-type: application/json 
 
-2. **GET:**[host]/_**ApiRest/countries/{page}[&size=s]**_
+2. **GET:**[host]/_**ApiRest/country?page={N}**_
 
-    You can get a paginated list of countries and specify the size of the page (the number of results which will be returned in each call). None of the GET request needs authentication.
+    You can get a paginated list of countries and specify the size of the page (the number of results which will be returned in each call).
 
 For example:
 
