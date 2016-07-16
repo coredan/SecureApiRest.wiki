@@ -52,7 +52,7 @@ Example of valid request headers:
     content-type: application/json
 
 ##POST METHOD:
-The POST method Indicates that we want to insert a new record (new Country in the countries list). **Needs Basic Athentication**.
+The POST method indicates that we want to insert a new record (new Country in the countries list). **Needs Basic Athentication**.
 
 :one: **POST:**[host]/_**api/v1/country**_
 
@@ -74,7 +74,7 @@ Example of valid request headers:
     }
 
 ##PUT METHOD:
-The PUT method Indicates that we want to **update** a new record with another one. **Needs Basic Athentication**
+The PUT method indicates that we want to **update** a new record with another one. **Needs Basic Athentication**
 
 :one: **PUT:**[host]/_**api/v1/country/{id}**_
 
@@ -96,7 +96,7 @@ Example of valid request headers:
     }
 
 ##DELETE METHOD:
-The DELETE HTTP method this method is called when we want to remove a country from the list.
+The DELETE HTTP is used to remove a country from the list.
 
 :one: **DELETE:**[host]/_**api/v1/country/{id}**_
 
