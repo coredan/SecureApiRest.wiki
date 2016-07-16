@@ -102,15 +102,11 @@ The DELETE HTTP is used to remove a country from the list.
 
 Example of valid request headers:
 
-    DELETE /api/v1/country/199 HTTP/1.1
+    DELETE /api/v1/country/10 HTTP/1.1
     HOST: localhost:8080
     content-type: application/json
     authorization: Basic YWRtaW46MDg5MWRh
     content-length: 51 
-    {	
-        "name":"NuevoPais22", 
-        "abbr":"NP2"
-    }
 
 ##Country Object - jSON representation:
 
