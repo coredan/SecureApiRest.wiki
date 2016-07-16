@@ -95,6 +95,23 @@ Example of valid request headers:
         "abbr":"ES"
     }
 
+##DELETE METHOD:
+The DELETE HTTP method this method is called when we want to remove a country from the list.
+
+:one: **DELETE:**[host]/_**api/v1/country/{id}**_
+
+Example of valid request headers:
+
+    DELETE /api/v1/country/199 HTTP/1.1
+    HOST: localhost:8080
+    content-type: application/json
+    authorization: Basic YWRtaW46MDg5MWRh
+    content-length: 51 
+    {	
+        "name":"NuevoPais22", 
+        "abbr":"NP2"
+    }
+
 ##Country Object - jSON representation:
 
 The Country object is very simple POJO with 3 properties: and **id (auto-generated)**, a country name and a country abbreviation (country code). In jSON representation, it looks like:
